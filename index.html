@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="sq" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy Albania - Platforma P2P dhe Plani i Biznesit</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sistem Notifikimesh (Toast Notifications) -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- ========================================== -->
+    <!--            LANDING PAGE SECTION            -->
+    <!-- ========================================== -->
+    <div id="landing-page">
+        <!-- Sticky Navbar -->
+        <header class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">StudyBuddy <span class="logo-badge">📚 AL</span></a>
+                <nav class="nav-links">
+                    <a href="#features">Si Funksionon</a>
+                    <a href="#pricing">Çmimet</a>
+                    <a href="#problem">Tregu</a>
+                    <button class="btn-theme-toggle" id="theme-toggle-btn" aria-label="Ndrysho Temën">🌙</button>
+                    <button class="btn-secondary" id="nav-login-btn">Hyr</button>
+                    <button class="btn-primary" id="nav-register-btn">Fillo Falas →</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Gjej shokun e duhur të studimit. <span class="gradient-text">Mëso 3x më shpejt.</span></h1>
+                    <p class="hero-subtitle">Platforma e parë shqiptare Peer-to-Peer (P2P) që lidh nxënësit bazuar në shkëmbimin e njohurive pa kosto financiare.</p>
+                    <div class="hero-actions">
+                        <button class="btn-primary btn-lg" id="hero-cta-btn">Fillo Falas Tani</button>
+                        <a href="#features" class="btn-scroll-down">Shiko si funksionon ↓</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="blob-bg"></div>
+                    <div class="match-animation-container">
+                        <div class="match-card card-1">
+                            <div class="avatar-circle av-p">A</div>
+                            <div>
+                                <h4>Arta (Tiranë)</h4>
+                                <span class="badge badge-success">Jep: Matematikë</span>
+                            </div>
+                        </div>
+                        <div class="match-line">
+                            <span class="match-pulse"></span>
+                        </div>
+                        <div class="match-card card-2">
+                            <div class="avatar-circle av-a">E</div>
+                            <div>
+                                <h4>Erin (Tiranë)</h4>
+                                <span class="badge badge-warning">Kërkon: Matematikë</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seksioni Problemi & Statistikat -->
+        <section id="problem" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Problemi Real i Tregut Shqiptar</h2>
+                    <p>Pse StudyBuddy Albania nuk është thjesht një ide, por një domosdoshmëri ekonomike.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="65">0%</h3>
+                        <p class="stat-label">Nxënës pa shok studimi apo mbështetje jashtë shkolle</p>
+                    </div>
+                    <div class="stat-card shadow-accent">
+                        <h3 class="stat-number" data-target="35">0€</h3>
+                        <p class="stat-label">Kostoja mesatare e një kopshtari/tutori privat për orë</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="0">0</h3>
+                        <p class="stat-label">Platforma të ngjashme funksionale P2P në Shqipëri</p>
+                    </div>
+                </div>
+                <div class="economic-context">
+                    <strong>💡 Koncepti Ekonomik (Kërkesa për Zëvendësues):</strong> Çmimet e larta të tutorëve privatë krijojnë një barrierë financiare. StudyBuddy shërben si një <em>shërbim zëvendësues (substitute good)</em> me kosto oportune zero për nxënësit.
+                </div>
+            </div>
+        </section>
+
+        <!-- Seksioni Si Funksionon -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Si Funksionon Platforma?</h2>
+                    <p>Një proces i thjeshtë me tre hapa që mundëson shkëmbimin e vlerës intelektuale.</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-icon">👤</div>
+                        <h3>1. Krijo Profilin Tënd</h3>
+                        <p>Zgjidh lëndët ku shkëlqen dhe ato ku ke nevojë për ndihmë (p.sh. Jep: Kimi, Kërkon: Anglisht).</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-icon">🤖</div>
+                        <h3>2. Algoritmi gjen Match-in</h3>
+                        <p>Sistemi gjen automatikisht nxënësit në qytetin ose shkollën tënde që plotësojnë nevojat e tua reciproke.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-icon">🚀</div>
+                        <h3>3. Studioni dhe Fitoni</h3>
+                        <p>Zhvilloni sesione studimi online ose fizike. Pa para, vetëm shkëmbim i pastër vlere.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seksioni Çmimet -->
+        <section id="pricing" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Modeli ynë i të Ardhurave</h2>
+                    <p>Si i mbulojmë kostot dhe si gjenerojmë fitim neto? Zgjidhni planin tuaj.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Plan Falas</h3>
+                        <div class="price-amount">0€<span>/muaj</span></div>
+                        <ul class="price-features">
+                            <li>3 lidhje (matches) në muaj</li>
+                            <li>Akses në grupe publike</li>
+                            <li>Chat bazik</li>
+                        </ul>
+                        <button class="btn-secondary btn-full register-trigger">Fillo Falas</button>
+                    </div>
+                    <div class="price-card popular">
+                        <span class="popular-tag">Më Popullori</span>
+                        <h3>Student Premium</h3>
+                        <div class="price-amount">5€<span>/muaj</span></div>
+                        <ul class="price-features">
+                            <li>Lidhje të pakufizuara</li>
+                            <li>Video sesione HD të integruara</li>
+                            <li>Badge Verifikimi në Profil</li>
+                            <li>Pa reklama</li>
+                        </ul>
+                        <button class="btn-primary btn-full register-trigger">Bli Premium</button>
+                    </div>
+                    <div class="price-card">
+                        <h3>Plani Shkolla</h3>
+                        <div class="price-amount">50€<span>/muaj</span></div>
+                        <ul class="price-features">
+                            <li>Akses total për të gjithë nxënësit</li>
+                            <li>Paneli i monitorimit për mësuesit</li>
+                            <li>Statistika të performancës akademike</li>
+                        </ul>
+                        <button class="btn-secondary btn-full register-trigger">Kontakto Shkollën</button>
+                    </div>
+                </div>
+                <div class="economic-context">
+                    <strong>💡 Koncepti Ekonomik (Strategjia e Çmimit):</strong> Përdorim <em>Strategjinë e Penetrimit në Treg</em> me një plan falas (Freemium) për të kapur masën kritike të përdoruesve, dhe çmim të ulët premium për elasticitet të lartë të kërkesës.
+                </div>
+            </div>
+        </section>
+
+        <!-- Seksioni Testimoniale -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Çfarë thonë Nxënësit?</h2>
+                    <p>Eksperienca reale nga gjithë Shqipëria.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="test-user">
+                            <div class="avatar-circle av-p">A</div>
+                            <div>
+                                <h5>Anisa K.</h5>
+                                <span>Tiranë</span>
+                            </div>
+                        </div>
+                        <p class="test-text">"Kisha probleme me Fizikën. Gjeta një Buddy që shkëlqente aty dhe unë e ndihmova me Letërsinë. Nota ime u rrit nga 7 në 9!"</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="test-user">
+                            <div class="avatar-circle av-s">K</div>
+                            <div>
+                                <h5>Krenar J.</h5>
+                                <span>Durrës</span>
+                            </div>
+                        </div>
+                        <p class="test-text">"Plani Premium prej 5€ më ka kursyer të paktën 120€ në muaj që do t'i shpenzoja për kurse private."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Gjerë -->
+        <footer class="main-footer">
+            <div class="container footer-content">
+                <p>&copy; 2026 StudyBuddy Albania. Projekt Kurrikular në lëndën e Ekonomisë.</p>
+                <p>Punoi: <strong>Nxënësi Shkëlqyer</strong></p>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!--          MODAL REGJISTRIMI / LOGIN         -->
+    <!-- ========================================== -->
+    <div id="auth-modal" class="modal-backdrop hidden">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="modal-title">Krijo Llogarinë Tënde</h3>
+                <button class="close-modal-btn" id="close-modal-btn">&times;</button>
+            </div>
+            <form id="auth-form" class="auth-form">
+                <div class="form-group">
+                    <label for="auth-name">Emri i Plotë</label>
+                    <input type="text" id="auth-name" placeholder="P.sh. Joni Hoxha" required>
+                </div>
+                <div class="form-group">
+                    <label for="auth-email">Email Adresa</label>
+                    <input type="email" id="auth-email" placeholder="joni@gmail.com" required>
+                    <span class="error-msg hidden" id="email-error">Ju lutem vendosni një email valid!</span>
+                </div>
+                <div class="form-group">
+                    <label for="auth-password">Fjalëkalimi (Min. 6 karaktere)</label>
+                    <input type="password" id="auth-password" placeholder="******" required>
+                    <span class="error-msg hidden" id="pass-error">Fjalëkalimi duhet të ketë të paktën 6 karaktere!</span>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Vazhdo te Dashboard 🚀</button>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!--            DASHBOARD PAGE SECTION          -->
+    <!-- ========================================== -->
+    <div id="dashboard-page" class="hidden">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <h3>StudyBuddy 📚</h3>
+            </div>
+            <div class="user-profile-summary">
+                <div class="avatar-circle av-p" id="user-avatar-placeholder">U</div>
+                <div>
+                    <h4 id="user-display-name">Përdorues</h4>
+                    <span class="user-status-badge">Plani Falas</span>
+                </div>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-item active" data-target="panel-search">🔍 Kërko Buddy</button>
+                <button class="menu-item" data-target="panel-sessions">📅 Sesionet e Mia</button>
+                <button class="menu-item" data-target="panel-progress">📊 Progresi Im</button>
+                <button class="menu-item highlight-menu" data-target="panel-biznes">💼 Plani i Biznesit (Ekonomi)</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn-logout" id="logout-btn">Dalje 🚪</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area of Dashboard -->
+        <main class="dashboard-main">
+            
+            <!-- PANEL 1: KERKO BUDDY -->
+            <section id="panel-search" class="dashboard-panel">
+                <div class="panel-header">
+                    <div>
+                        <h2>Gjej Shokun tënd të Studimit</h2>
+                        <p>Filtro sipas lëndës, qytetit dhe nivelit për të gjetur përputhjen ideale ekonomike-intelektuale.</p>
+                    </div>
+                </div>
+
+                <!-- Filtra Live -->
+                <div class="filter-bar">
+                    <div class="filter-group">
+                        <label>Kërko me emër</label>
+                        <input type="text" id="search-name-input" placeholder="Shkruaj emrin...">
+                    </div>
+                    <div class="filter-group">
+                        <label>Lënda ku ke nevojë</label>
+                        <select id="filter-subject">
+                            <option value="all">Të gjitha lëndët</option>
+                            <option value="Matematikë">Matematikë</option>
+                            <option value="Anglisht">Anglisht</option>
+                            <option value="Fizikë">Fizikë</option>
+                            <option value="Kimi">Kimi</option>
+                            <option value="Biologji">Biologji</option>
+                            <option value="Informatikë">Informatikë</option>
+                            <option value="Histori">Histori</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Qyteti</label>
+                        <select id="filter-city">
+                            <option value="all">Të gjitha qytetet</option>
+                            <option value="Tiranë">Tiranë</option>
+                            <option value="Durrës">Durrës</option>
+                            <option value="Shkodër">Shkodër</option>
+                            <option value="Vlorë">Vlorë</option>
+                            <option value="Elbasan">Elbasan</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Niveli i Buddy-t</label>
+                        <select id="filter-level">
+                            <option value="all">Të gjitha nivelet</option>
+                            <option value="Bazik">Bazik</option>
+                            <option value="Mesëm">Mesëm</option>
+                            <option value="Avancuar">Avancuar</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Grid i Kartave (Nxënësit) -->
+                <div class="buddy-grid" id="buddy-grid-container">
+                    <!-- Do të gjenerohet dinamikisht nga JS -->
+                </div>
+            </section>
+
+            <!-- PANEL 2: SESIONET E MIA -->
+            <section id="panel-sessions" class="dashboard-panel hidden">
+                <div class="panel-header">
+                    <h2>Sesionet e Mia të Studimit</h2>
+                    <p>Menaxho oraret e tua dhe bashkohu në dhomat virtuale P2P.</p>
+                </div>
+                
+                <div class="sessions-layout">
+                    <!-- Kalendari i thjeshtë javor -->
+                    <div class="calendar-card">
+                        <h3>Java Aktuale</h3>
+                        <div class="week-grid">
+                            <div class="day-cell"><span>Hën</span></div>
+                            <div class="day-cell active-day"><span>Mar</span><div class="event-dot"></div></div>
+                            <div class="day-cell"><span>Mër</span></div>
+                            <div class="day-cell active-day"><span>Enj</span><div class="event-dot"></div></div>
+                            <div class="day-cell"><span>Pre</span></div>
+                            <div class="day-cell"><span>Sht</span></div>
+                            <div class="day-cell"><span>Die</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Lista e sesioneve të ardhshme -->
+                    <div class="sessions-list-container">
+                        <h3>Sesionet e Radhës</h3>
+                        <div class="session-row-card">
+                            <div class="avatar-circle av-a">E</div>
+                            <div class="session-details">
+                                <h4>Erin Hoxha</h4>
+                                <p>Lënda: <strong>Matematikë (Integralet)</strong></p>
+                                <span class="session-time">E Martë, 16:00 - 17:30</span>
+                            </div>
+                            <button class="btn-primary btn-sm join-btn">Bashkohu 💻</button>
+                        </div>
+                        <div class="session-row-card">
+                            <div class="avatar-circle av-s">S</div>
+                            <div class="session-details">
+                                <h4>Sara Gjoka</h4>
+                                <p>Lënda: <strong>Anglisht (IELTS Prep)</strong></p>
+                                <span class="session-time">E Enjte, 15:00 - 16:30</span>
+                            </div>
+                            <button class="btn-primary btn-sm join-btn">Bashkohu 💻</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PANEL 3: PROGRESI IM -->
+            <section id="panel-progress" class="dashboard-panel hidden">
+                <div class="panel-header">
+                    <h2>Statistikat dhe Progresi Akademik</h2>
+                    <p>Monitorimi i vlerës së shtuar intelektuale përmes orëve të shkëmbimit.</p>
+                </div>
+
+                <div class="stats-summary-grid">
+                    <div class="mini-stat-card">
+                        <h4>12</h4>
+                        <p>Sesione Totale</p>
+                    </div>
+                    <div class="mini-stat-card">
+                        <h4>18.5</h4>
+                        <p>Orë Studimi</p>
+                    </div>
+                    <div class="mini-stat-card">
+                        <h4>3</h4>
+                        <p>Buddy Aktivë</p>
+                    </div>
+                    <div class="mini-stat-card">
+                        <h4>4</h4>
+                        <p>Lëndë të Mbuluara</p>
+                    </div>
+                </div>
+
+                <!-- Grafik Bar Horizontal me CSS të Pastër -->
+                <div class="chart-section-card">
+                    <h3>Orë Studimi sipas Lëndëve</h3>
+                    <div class="bar-chart-horizontal">
+                        <div class="chart-row">
+                            <span class="chart-label">Matematikë</span>
+                            <div class="bar-wrapper"><div class="bar-fill accent" style="width: 80%;">8h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Anglisht</span>
+                            <div class="bar-wrapper"><div class="bar-fill primary" style="width: 50%;">5h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Fizikë</span>
+                            <div class="bar-wrapper"><div class="bar-fill warning" style="width: 35%;">3.5h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="chart-label">Kimi</span>
+                            <div class="bar-wrapper"><div class="bar-fill error" style="width: 20%;">2h</div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabela e Historikut -->
+                <div class="table-card">
+                    <h3>Historiku i 5 Sesioneve të Fundit</h3>
+                    <div class="responsive-table-wrapper">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Buddy</th>
+                                    <th>Lënda</th>
+                                    <th>Kohëzgjatja</th>
+                                    <th>Vlerësimi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>18/05/2026</td>
+                                    <td>Arta Kelmendi</td>
+                                    <td>Matematikë</td>
+                                    <td>2.0 orë</td>
+                                    <td>⭐⭐⭐⭐⭐</td>
+                                </tr>
+                                <tr>
+                                    <td>15/05/2026</td>
+                                    <td>Erin Hoxha</td>
+                                    <td>Anglisht</td>
+                                    <td>1.5 orë</td>
+                                    <td>⭐⭐⭐⭐⭐</td>
+                                </tr>
+                                <tr>
+                                    <td>12/05/2026</td>
+                                    <td>Dea Shehu</td>
+                                    <td>Biologji</td>
+                                    <td>1.0 orë</td>
+                                    <td>⭐⭐⭐⭐</td>
+                                </tr>
+                                <tr>
+                                    <td>10/05/2026</td>
+                                    <td>Luka Marku</td>
+                                    <td>Informatikë</td>
+                                    <td>2.0 orë</td>
+                                    <td>⭐⭐⭐⭐⭐</td>
+                                </tr>
+                                <tr>
+                                    <td>08/05/2026</td>
+                                    <td>Sara Gjoka</td>
+                                    <td>Anglisht</td>
+                                    <td>1.5 orë</td>
+                                    <td>⭐⭐⭐⭐</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PANEL 4: PLANI I BIZNESIT (ZEMRA EKONOMIKE) -->
+            <section id="panel-biznes" class="dashboard-panel hidden">
+                <div class="panel-header biz-header">
+                    <div>
+                        <h2>💼 Plani i Biznesit Interaktiv: StudyBuddy Albania</h2>
+                        <p>Zonë Akademike: Demonstrimi i koncepteve mikro dhe makroekonomike të mësuara në shkollë.</p>
+                    </div>
+                </div>
+
+                <!-- Tab Navigimi i Brendshëm për Plan Biznesi -->
+                <div class="biz-tabs">
+                    <button class="biz-tab-btn active" data-tab="tab-market">Tregu (TAM/SAM/SOM)</button>
+                    <button class="biz-tab-btn" data-tab="tab-breakeven">Kostot & Break-Even</button>
+                    <button class="biz-tab-btn" data-tab="tab-projections">Financat 12-Mujore</button>
+                    <button class="biz-tab-btn" data-tab="tab-competition">Konkurrenca</button>
+                    <button class="biz-tab-btn" data-tab="tab-marketing-plan">Marketing & Quiz</button>
+                </div>
+
+                <!-- TAB 1: ANALIZA E TREGUT -->
+                <div id="tab-market" class="biz-tab-content">
+                    <div class="grid-2col">
+                        <div class="card">
+                            <h3>Vizualizimi i Madhësisë së Tregut</h3>
+                            <p class="mb-4">Segmentimi i tregut potencial në Shqipëri bazuar në vlerën monetare vjetore.</p>
+                            
+                            <!-- Rrathët Koncentrikë me CSS -->
+                            <div class="market-target-container">
+                                <div class="circle-tam">
+                                    <span class="circle-label">TAM: 2.5M €</span>
+                                    <div class="circle-sam">
+                                        <span class="circle-label">SAM: 750K €</span>
+                                        <div class="circle-som">
+                                            <span class="circle-label">SOM: 25K €</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card flex-column-justify">
+                            <div class="economic-term-box">
+                                <h4>TAM (Total Addressable Market) - Tregu Tërësor i Disponueshëm</h4>
+                                <p>I gjithë universi i konsumatorëve potencialë. Në Shqipëri ka rreth 500,000 nxënës e studentë. Nëse secili do paguante vlerën bazë 5€/vit, tregu total është 2,500,000€.</p>
+                            </div>
+                            <div class="economic-term-box">
+                                <h4>SAM (Serviceable Addressable Market) - Tregu i Shërbyeshëm</h4>
+                                <p>Pjesa e TAM që ka qasje teknologjike (smartphone/internet). Pllogaritim 150,000 nxënës të shkollave të mesme dhe universiteteve në qytetet kryesore = 750,000€/vit.</p>
+                            </div>
+                            <div class="economic-term-box">
+                                <h4>SOM (Serviceable Obtainable Market) - Tregu i Arritshëm</h4>
+                                <p>Targeti ynë real për Vitin e Parë. Synojmë të kapim 5,000 përdorues premium që gjenerojnë saktësisht <strong>25,000€ në vit</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: KOSTOT DHE BREAK-EVEN -->
+                <div id="tab-breakeven" class="biz-tab-content hidden">
+                    <div class="economic-context mb-4">
+                        <strong>📊 Formula Matematikore Ekonomike:</strong><br>
+                        $$\text{Pika e Barazimit (Break-Even Point)} = \frac{\text{Kosto Fikse Totale}}{\text{Çmimi për Njësi} - \text{Kosto Variabile për Njësi}}$$
+                    </div>
+
+                    <div class="grid-2col">
+                        <!-- Tabelë Kostosh -->
+                        <div class="card">
+                            <h3>Struktura e Kostove (Mujore)</h3>
+                            <table class="custom-table">
+                                <thead>
+                                    <tr><th>Lloji i Kostos</th><th>Përshkrimi</th><th>Vlera (€)</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="row-fixed"><td>Kosto Fikse (FC)</td><td>Hosting Server & Domain</td><td>30 €</td></tr>
+                                    <tr class="row-fixed"><td>Kosto Fikse (FC)</td><td>Marketing dhe Promocion</td><td>100 €</td></tr>
+                                    <tr class="row-variable"><td>Kosto Variabile (VC)</td><td>Suport / Server për përdorues</td><td>0.50 € / student</td></tr>
+                                    <tr class="row-summary"><td><strong>Totali Fiks (TFC)</strong></td><td>Kosto e pandryshueshme</td><td><strong>130 € / muaj</strong></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Llogaritësi Interaktiv -->
+                        <div class="card">
+                            <h3>Llogaritësi Interaktiv i Pikës së Barazimit</h3>
+                            <p>Lëviz slider-in për të parë si ndryshojnë të ardhurat dhe nëse biznesi del me fitim neto.</p>
+                            
+                            <div class="slider-control-container">
+                                <label>Numri i abonentëve Premium: <span id="be-subscriber-count" class="highlight-text-large">10</span></label>
+                                <input type="range" id="be-slider" min="0" max="100" value="10" class="custom-slider">
+                            </div>
+
+                            <!-- Grafik Vizual Dinamik me CSS -->
+                            <div class="be-chart-container">
+                                <div class="be-bar-wrapper">
+                                    <div class="be-label">Kostot Totale: <span id="be-cost-text">135€</span></div>
+                                    <div class="be-bar-bg"><div id="be-cost-bar" class="be-bar-fill bg-error" style="height: 40%;"></div></div>
+                                </div>
+                                <div class="be-bar-wrapper">
+                                    <div class="be-label">Të Ardhurat: <span id="be-revenue-text">50€</span></div>
+                                    <div class="be-bar-bg"><div id="be-revenue-bar" class="be-bar-fill bg-accent" style="height: 15%;"></div></div>
+                                </div>
+                            </div>
+
+                            <div id="be-status-alert" class="status-badge-box alert-danger">
+                                Biznes i humbur. Duhen edhe të paktën 19 abonentë për të arritur Break-Even (29 abonentë).
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: PROJEKTIMI FINANCIAR 12-MUJOR -->
+                <div id="tab-projections" class="biz-tab-content hidden">
+                    <div class="card mb-4">
+                        <h3>Grafiku i Rritjes Financiare (Viti i Parë)</h3>
+                        <p>Të ardhurat mujore (jeshile) përkundrejt kostove (kuqe) bazuar në modelin e penetrimit.</p>
+                        
+                        <!-- Grafiku Bar Vertikal i gjeneruar nga JS -->
+                        <div class="vertical-chart-container" id="financial-growth-chart">
+                            <!-- Do të popullohet dinamikisht nga JS -->
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Pasqyra e Detajuar e Fluksit të Parasë (Cash Flow)</h3>
+                        <div class="responsive-table-wrapper">
+                            <table class="custom-table text-center" id="cashflow-table">
+                                <thead>
+                                    <tr>
+                                        <th>Muaji</th>
+                                        <th>Abonentë</th>
+                                        <th>Të Ardhura (€)</th>
+                                        <th>Kosto Totale (€)</th>
+                                        <th>Fitimi Neto (€)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Gjenerohet nga JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: ANALIZA E KONKURRENCES -->
+                <div id="tab-competition" class="biz-tab-content hidden">
+                    <div class="card mb-4">
+                        <h3>Matrica e Konkurrencës dhe Pozicionimi në Treg</h3>
+                        <p>Krahasimi i StudyBuddy me alternativat ekzistuese në tregun shqiptar.</p>
+                        
+                        <div class="responsive-table-wrapper">
+                            <table class="custom-table competition-table">
+                                <thead>
+                                    <tr>
+                                        <th>Kriteret</th>
+                                        <th class="highlight-th">StudyBuddy Albania</th>
+                                        <th>Tutorë Privatë</th>
+                                        <th>YouTube / Google</th>
+                                        <th>Asnjë Veprim</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>Kosto/Çmimi</strong></td><td>✅ Shumë i Ulët (0-5€)</td><td>❌ Shumë i Lartë (20-50€/h)</td><td>✅ Falas</td><td>✅ Falas</td></tr>
+                                    <tr><td><strong>Personalizimi</strong></td><td>✅ I lartë (1-on-1 match)</td><td>✅ I lartë</td><td>❌ Zero (Video pasive)</td><td>❌ Zero</td></tr>
+                                    <tr><td><strong>Interaktiviteti</strong></td><td>✅ Dyanshëm (Mëson & Jep)</td><td>✅ Njëanshëm</td><td>❌ Zero</td><td>❌ Zero</td></tr>
+                                    <tr><td><strong>Aksesueshmëria</strong></td><td>✅ 24/7 Online ose Fizik</td><td>❌ E kufizuar në kohë</td><td>✅ 24/7</td><td>❌ Nuk ka</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Avantazhi ynë Konkurrues i Qëndrueshëm (VRIO Framework)</h3>
+                        <p>Pse modeli ynë nuk kopjohet lehtë?</p>
+                        <ul>
+                            <li><strong>Efekti i Rrjetit (Network Effects):</strong> Sa më shumë nxënës të shtohen në platformë, aq më e vlefshme bëhet ajo dhe aq më e vështirë është për konkurrentët të na arrijnë.</li>
+                            <li><strong>Kosto Oportune zero:</strong> Nxënësi paguan me njohuri, jo me para kapitale. Ky është një inovacion radikal në tregun arsimor shqiptar.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- TAB 5: MARKETING DHE QUIZ -->
+                <div id="tab-marketing-plan" class="biz-tab-content hidden">
+                    <div class="grid-2col">
+                        <div class="card">
+                            <h3>Strategjia e Marketingut & Funnel</h3>
+                            <div class="funnel-container">
+                                <div class="funnel-stage stage-1">Ndërgjegjësimi (TikTok Organic) - 0€</div>
+                                <div class="funnel-stage stage-2">Interesi (Fletëpalosje në Shkolla) - 30€</div>
+                                <div class="funnel-stage stage-3">Provë (Plani Falas - 3 Matches)</div>
+                                <div class="funnel-stage stage-4">Konvertimi (Premium Student - 5€)</div>
+                            </div>
+                            
+                            <!-- LLOGARITËSI I ELASTICITETIT (Bonus Ekstra) -->
+                            <h3 class="mt-4">Simuluesi i Elasticitetit të Kërkesës</h3>
+                            <p>Çfarë ndodh nëse rrisim çmimin nga 5€ në 10€?</p>
+                            <div class="flex-gap-sm mt-2">
+                                <button class="btn-secondary btn-sm" id="btn-elasticity-test">Llogarit Elasticitetin</button>
+                                <div id="elasticity-result" class="status-badge-box text-small hidden"></div>
+                            </div>
+                        </div>
+
+                        <!-- QUIZ EKONOMIK -->
+                        <div class="card">
+                            <h3>Testo Njohuritë e Tua në Ekonomi (Quiz)</h3>
+                            <p class="mb-4">Provoni nëse jeni gati për provimin përmbyllës të lëndës!</p>
+                            
+                            <div id="quiz-box">
+                                <div class="quiz-question" id="quiz-question-text">Pyetja do të shfaqet këtu...</div>
+                                <div class="quiz-options flex-column-gap" id="quiz-options-container">
+                                    <!-- Gjenerohet nga JS -->
+                                </div>
+                                <div class="quiz-footer mt-4">
+                                    <span id="quiz-progress-text">Pyetja 1 nga 10</span>
+                                    <div id="quiz-score-live" style="font-weight: 600;">Pikët: 0</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JavaScript Injection -->
+    <script src="script.js"></script>
+</body>
+</html>
